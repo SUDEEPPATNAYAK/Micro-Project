@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+networkx
+matplotlib
+requests
+httpx
+pytest
+folium
+geopy
+h3
